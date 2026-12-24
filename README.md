@@ -1,6 +1,6 @@
 # Kruthica D. — Portfolio
 
-[Visit the portfolio](https://kruthica-paper-peaks.woollyisle16384.chatgpt.site)
+[Visit the portfolio](https://kruthica.github.io/My_portfolio/)
 
 The current portfolio uses HTML, CSS and JavaScript. Edit the page in `index.html`, project details in `public/content.js` and interactions in `public/app.js`. The earlier React version lives in `src/`.
 
