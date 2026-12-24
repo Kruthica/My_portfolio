@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#292339">
+    <meta name="description" content="A WebGL mountain film festival preview with a scroll-led 3D landscape.">
+    <title>FOLD — Mountain Film Festival</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="festival-content.js" defer></script>
+    <script src="webgl-scene.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <canvas class="webgl-canvas" id="fold-webgl-scene" aria-hidden="true"></canvas>
+    <a class="skip-link" href="#main" data-copy="accessibility.skip"></a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" data-aria-label="accessibility.brandHome">
+        <span class="brand__symbol" aria-hidden="true">F</span>
+        <span class="brand__name" data-copy="festival.name"></span>
+        <span class="brand__descriptor" data-copy="festival.descriptor"></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+        <span data-copy="navigation.menu"></span>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" data-aria-label="accessibility.mainNavigation">
+        <ul class="primary-navigation__list" id="navigation-links"></ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero scene-host" id="top" data-scene-host="hero" aria-labelledby="hero-title">
+        <div class="scene-art scene-art--hero" aria-hidden="true">
+          <div class="scene-art__sky"></div>
+          <img class="fold-cloud-front fold-cloud-front--left" src="assets/fold-cloud-front.svg" alt="" fetchpriority="high">
+          <img class="fold-cloud-front fold-cloud-front--right" src="assets/fold-cloud-front.svg" alt="" fetchpriority="high">
+          <img class="fold-mountain-back" src="assets/fold-mountain-back.svg" alt="" fetchpriority="high">
+          <img class="fold-mountain-mid" src="assets/fold-mountain-mid.svg" alt="" fetchpriority="high">
+          <img class="fold-mountain-front" src="assets/fold-mountain-front.svg" alt="" fetchpriority="high">
+          <img class="fold-trees fold-trees--hero" src="assets/fold-trees.svg" alt="" fetchpriority="high">
+          <img class="fold-balloon fold-balloon--hero" src="assets/fold-balloon.svg" alt="" fetchpriority="high">
+          <span class="scene-art__grain"></span>
+        </div>
+        <div class="hero__content content-wrap">
+          <p class="eyebrow hero__eyebrow">
+            <span data-copy="hero.eyebrow"></span>
+            <span aria-hidden="true">·</span>
+            <span data-copy="festival.edition"></span>
+          </p>
+          <h1 id="hero-title">
+            <span data-copy="hero.heading"></span>
+            <em data-copy="hero.accent"></em>
+          </h1>
+          <p class="hero__intro" data-copy="hero.intro"></p>
+          <div class="hero__actions">
+            <a class="button button--light" href="#films" data-copy="navigation.programme"></a>
+            <a class="text-link hero__secondary" href="#venues" data-copy="navigation.venue"></a>
+          </div>
+          <p class="hero__details">
+            <span data-copy="festival.edition"></span>
+            <span aria-hidden="true">/</span>
+            <span data-copy="festival.dates"></span>
+            <span aria-hidden="true">/</span>
+            <span data-copy="venue.locations.0.name"></span>
+          </p>
+        </div>
+        <a class="scroll-cue" href="#films">
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+          <span data-copy="navigation.scroll"></span>
+        </a>
+      </section>
+
+      <section class="chapter chapter--films scene-host" id="films" data-scene-host="films" aria-labelledby="films-title">
+        <div class="scene-art scene-art--films" aria-hidden="true">
+          <div class="scene-art__sky"></div>
+          <img class="fold-cloud-front fold-cloud-front--film" src="assets/fold-cloud-front.svg" alt="" loading="lazy">
+          <img class="fold-mountain-back" src="assets/fold-mountain-back.svg" alt="" loading="lazy">
+          <img class="fold-mountain-mid" src="assets/fold-mountain-mid.svg" alt="" loading="lazy">
+          <img class="fold-mountain-front" src="assets/fold-mountain-front.svg" alt="" loading="lazy">
+          <img class="fold-trees fold-trees--film" src="assets/fold-trees.svg" alt="" loading="lazy">
+          <img class="fold-balloon fold-balloon--film" src="assets/fold-balloon.svg" alt="" loading="lazy">
+          <span class="scene-art__grain"></span>
+        </div>
+        <div class="chapter__content content-wrap">
+          <div class="section-heading section-heading--light">
+            <p class="eyebrow" data-copy="films.eyebrow"></p>
+            <h2 id="films-title">
+              <span data-copy="films.heading"></span>
+              <em data-copy="films.accent"></em>
+            </h2>
+            <p data-copy="films.intro"></p>
+          </div>
+          <div class="film-note">
+            <span class="film-note__number" aria-hidden="true">01</span>
+            <div>
+              <p class="eyebrow" data-copy="films.listingLabel"></p>
+              <h3 data-copy="films.listingTitle"></h3>
+              <p data-copy="films.listingNote"></p>
+            </div>
+            <a class="round-link" href="#journal" data-aria-label="accessibility.journalLink">
+              <span aria-hidden="true">↘</span>
+            </a>
+          </div>
+          <div class="film-entries" id="film-entries" data-aria-label="accessibility.filmListings"></div>
+          <div class="film-themes" id="film-themes" data-aria-label="accessibility.filmThemes"></div>
+        </div>
+      </section>
+
+      <section class="chapter chapter--venue scene-host" id="venues" data-scene-host="venue" aria-labelledby="venue-title">
+        <div class="scene-art scene-art--venue" aria-hidden="true">
+          <div class="scene-art__sky"></div>
+          <img class="fold-cloud-front fold-cloud-front--venue" src="assets/fold-cloud-front.svg" alt="" loading="lazy">
+          <img class="fold-mountain-back" src="assets/fold-mountain-back.svg" alt="" loading="lazy">
+          <img class="fold-mountain-mid" src="assets/fold-mountain-mid.svg" alt="" loading="lazy">
+          <img class="fold-mountain-front" src="assets/fold-mountain-front.svg" alt="" loading="lazy">
+          <img class="fold-trees fold-trees--venue" src="assets/fold-trees.svg" alt="" loading="lazy">
+          <span class="venue-sun" aria-hidden="true"></span>
+          <span class="scene-art__grain"></span>
+        </div>
+        <div class="chapter__content chapter__content--venue content-wrap">
+          <div class="venue-card">
+            <p class="eyebrow" data-copy="venue.eyebrow"></p>
+            <h2 id="venue-title">
+              <span data-copy="venue.heading"></span>
+              <em data-copy="venue.accent"></em>
+            </h2>
+            <p class="venue-card__description" data-copy="venue.description"></p>
+            <div class="venue-facts">
+              <div class="venue-location-list" id="venue-locations"></div>
+              <div>
+                <span class="eyebrow" data-copy="venue.whenLabel"></span>
+                <strong data-copy="festival.dates"></strong>
+              </div>
+            </div>
+            <a class="text-link" href="#tickets" data-copy="navigation.access"></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="journal" id="journal" data-scene-host="journal" aria-labelledby="journal-title">
+        <div class="journal__stars" aria-hidden="true"></div>
+        <div class="content-wrap journal__content">
+          <div class="journal__intro">
+            <p class="eyebrow" data-copy="journal.eyebrow"></p>
+            <h2 id="journal-title">
+              <span data-copy="journal.heading"></span>
+              <em data-copy="journal.accent"></em>
+            </h2>
+            <p data-copy="journal.intro"></p>
+          </div>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+
+      <section class="last-light scene-host" id="ending" data-scene-host="ending" aria-labelledby="ending-title">
+        <div class="scene-art scene-art--ending" aria-hidden="true">
+          <div class="scene-art__sky"></div>
+          <img class="fold-cloud-front fold-cloud-front--ending" src="assets/fold-cloud-front.svg" alt="" loading="lazy">
+          <img class="fold-mountain-back" src="assets/fold-mountain-back.svg" alt="" loading="lazy">
+          <img class="fold-mountain-mid" src="assets/fold-mountain-mid.svg" alt="" loading="lazy">
+          <img class="fold-mountain-front" src="assets/fold-mountain-front.svg" alt="" loading="lazy">
+          <img class="fold-moon" src="assets/fold-moon.svg" alt="" loading="lazy">
+          <img class="fold-trees fold-trees--ending" src="assets/fold-trees.svg" alt="" loading="lazy">
+          <span class="scene-art__grain"></span>
+        </div>
+        <div class="last-light__content content-wrap">
+          <p class="eyebrow" data-copy="ending.eyebrow"></p>
+          <h2 id="ending-title" data-copy="ending.heading"></h2>
+          <p data-copy="ending.copy"></p>
+          <a class="button button--dark" href="#tickets" data-copy="navigation.tickets"></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer" data-scene-host="footer">
+      <div class="footer-landscape" aria-hidden="true">
+        <img class="fold-trees fold-trees--footer" src="assets/fold-trees.svg" alt="" loading="lazy">
+        <img class="fold-moon fold-moon--footer" src="assets/fold-moon.svg" alt="" loading="lazy">
+      </div>
+      <div class="content-wrap footer__main">
+        <div class="footer__about">
+          <a class="footer__brand" href="#top" data-aria-label="accessibility.brandHome">
+            <span class="brand__symbol" aria-hidden="true">F</span>
+            <span data-copy="festival.name"></span>
+          </a>
+          <p class="eyebrow" data-copy="festival.descriptor"></p>
+          <p class="footer__summary" data-copy="footer.summary"></p>
+          <p class="footer__meta">
+            <span data-copy="festival.edition"></span>
+            <span aria-hidden="true">/</span>
+            <span data-copy="festival.dates"></span>
+            <span aria-hidden="true">/</span>
+            <span data-copy="venue.locations.0.name"></span>
+          </p>
+          <div class="footer__ticket-note" id="tickets">
+            <p class="eyebrow" data-copy="tickets.eyebrow"></p>
+            <h2 data-copy="tickets.heading"></h2>
+            <p data-copy="tickets.note"></p>
+          </div>
+        </div>
+        <div class="footer__signup">
+          <h2 data-copy="footer.signupHeading"></h2>
+          <p data-copy="footer.signupCopy"></p>
+          <form id="newsletter-form" novalidate>
+            <label class="sr-only" for="newsletter-email" data-copy="footer.emailLabel"></label>
+            <div class="signup-row">
+              <input id="newsletter-email" name="email" type="email" autocomplete="email" required data-placeholder="footer.emailPlaceholder">
+              <button type="submit" data-copy="footer.submit"></button>
+            </div>
+            <p class="form-note" data-copy="footer.formNote"></p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <nav class="footer-nav" data-aria-label="accessibility.footerNavigation">
+          <div>
+            <h2 data-copy="footer.navPrimaryHeading"></h2>
+            <ul id="footer-primary-links"></ul>
+          </div>
+          <div>
+            <h2 data-copy="footer.navVisitHeading"></h2>
+            <ul id="footer-visit-links"></ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom content-wrap">
+        <p data-copy="footer.copyright"></p>
+        <nav data-aria-label="accessibility.legalNavigation">
+          <ul id="footer-legal-links"></ul>
+        </nav>
+        <a href="#top" class="back-to-top" data-copy="navigation.backToTop"></a>
+      </div>
+    </footer>
+
+    <dialog class="info-dialog" id="info-dialog" aria-labelledby="dialog-title">
+      <form method="dialog">
+        <button class="dialog-close" data-aria-label="accessibility.closeDialog">×</button>
+      </form>
+      <p class="eyebrow" data-copy="dialog.previewLabel"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-copy"></p>
+    </dialog>
+  </body>
+</html>

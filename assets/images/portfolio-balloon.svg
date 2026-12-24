@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="400" viewBox="0 0 260 400" fill="none">
+  <defs>
+    <clipPath id="envelope">
+      <path d="M130 18c-62 0-105 58-105 132 0 61 27 104 73 141l13 22h38l13-22c46-37 73-80 73-141C235 76 192 18 130 18Z"/>
+    </clipPath>
+    <linearGradient id="balloonShade" x1="25" x2="235" y1="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6c6a9"/>
+      <stop offset=".48" stop-color="#ffe4c9"/>
+      <stop offset="1" stop-color="#d88778"/>
+    </linearGradient>
+  </defs>
+  <path d="M130 18c-62 0-105 58-105 132 0 61 27 104 73 141l13 22h38l13-22c46-37 73-80 73-141C235 76 192 18 130 18Z" fill="url(#balloonShade)" stroke="#fff0dc" stroke-width="4"/>
+  <g clip-path="url(#envelope)">
+    <path d="M77 25c-36 28-58 71-55 127 3 61 29 100 73 139l17 24 22-7-17-34c-29-50-39-89-37-150 1-40 9-72 26-102L77 25Z" fill="#e79480"/>
+    <path d="M142 18c-24 47-33 96-32 149 0 57 13 104 36 146l-22 8c-28-42-42-92-43-151-1-60 9-112 34-153l27 1Z" fill="#fff0d9" opacity=".92"/>
+    <path d="M180 31c-17 42-25 87-24 137 0 56 10 101 29 138l-23 13c-25-43-37-94-38-151-1-57 8-108 29-150l27 13Z" fill="#df8a79"/>
+    <path d="M223 72c-15 33-21 68-20 109 0 50 9 91 28 124l-27 5c-19-40-29-84-30-133-1-47 6-89 21-127l28 22Z" fill="#fff0d9" opacity=".88"/>
+    <path d="M16 156c64 24 128 30 193 18v19c-64 17-128 11-193-16v-21Z" fill="#fff4e5" opacity=".18"/>
+  </g>
+  <path d="M98 294 113 328M162 294l-15 34" stroke="#755264" stroke-width="3"/>
+  <path d="M111 330h38v10h-38z" fill="#755264"/>
+  <path d="m108 340 5 38h34l5-38h-44Z" fill="#805541" stroke="#dfae8f" stroke-width="3"/>
+  <path d="M112 349h36" stroke="#c28e72" stroke-width="3"/>
+  <path d="M77 86c13-23 31-36 53-40" stroke="#fff8e9" stroke-linecap="round" stroke-width="5" opacity=".55"/>
+</svg>

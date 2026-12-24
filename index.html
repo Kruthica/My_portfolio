@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#33243f">
+    <meta
+      name="description"
+      content="Kruthica D is an Electronics and Computer Engineering student at VIT Chennai who builds interactive applications and explores AI."
+    >
+    <title>Kruthica D — Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="journey-scene" aria-hidden="true">
+      <div class="journey-scene__sky"></div>
+      <div class="journey-scene__stars"></div>
+      <div class="journey-scene__horizon-glow"></div>
+      <img class="journey-scene__clouds journey-scene__clouds--far" src="assets/images/portfolio-clouds.svg" alt="" width="1440" height="900" fetchpriority="high">
+      <img class="journey-scene__moon" src="assets/images/portfolio-moon.svg" alt="" width="220" height="220" fetchpriority="high">
+      <img class="journey-scene__mountains journey-scene__mountains--far" src="assets/images/portfolio-mountains-far.svg" alt="" width="1440" height="900" fetchpriority="high">
+      <img class="journey-scene__clouds journey-scene__clouds--near" src="assets/images/portfolio-clouds.svg" alt="" width="1440" height="900" fetchpriority="high">
+      <img class="journey-scene__mountains journey-scene__mountains--mid" src="assets/images/portfolio-mountains-mid.svg" alt="" width="1440" height="900" fetchpriority="high">
+      <img class="journey-scene__balloon" src="assets/images/portfolio-balloon.svg" alt="" width="260" height="400" fetchpriority="high">
+      <img class="journey-scene__mountains journey-scene__mountains--near" src="assets/images/portfolio-mountains-near.svg" alt="" width="1440" height="900" fetchpriority="high">
+      <img class="journey-scene__trees" src="assets/images/portfolio-trees.svg" alt="" width="1440" height="900" fetchpriority="high">
+      <img class="journey-scene__mist" src="assets/images/portfolio-mist.svg" alt="" width="1440" height="900" fetchpriority="high">
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Kruthica D, home">
+        <span class="wordmark__initial">K</span>
+        <span>Kruthica D</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#skills">Skills</a>
+        <a class="site-nav__contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" data-scene-section="hero" aria-labelledby="hero-title">
+        <div class="hero__inner section-shell">
+          <div class="hero__copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> VIT Chennai <span class="eyebrow__separator">/</span> Year 02</p>
+            <h1 id="hero-title">Hi, I’m <span>Kruthica D.</span></h1>
+            <p class="hero__statement">
+              I build interactive React apps and explore how AI can help people work with information.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#work">Explore projects <span aria-hidden="true">↓</span></a>
+              <a class="button button--text" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            </div>
+            <p class="hero__note">Electronics &amp; Computer Engineering student · Curious about interfaces, APIs, and AI</p>
+          </div>
+          <a class="hero__scroll" href="#about"><span aria-hidden="true">↓</span> Scroll to explore</a>
+        </div>
+      </section>
+
+      <section class="section section--about" id="about" data-scene-section="about" aria-labelledby="about-title">
+        <div class="section-shell about-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span class="section-index">01</span> About</p>
+            <h2 id="about-title">Curious by nature.<br><em>Technical by training.</em></h2>
+          </div>
+          <div class="about-copy reveal">
+            <p class="about-copy__lead">
+              I’m a second-year Electronics and Computer Engineering student at VIT Chennai. I like following a question from the interface down to the API.
+            </p>
+            <p>
+              How does a borrowed book show up in a student’s history? How can a chat window show an answer as it arrives? Questions like these shape the things I build.
+            </p>
+            <p>
+              I’m learning Python, Java, and C++, practicing data structures and algorithms, and exploring machine learning, generative AI, and retrieval-augmented generation (RAG).
+            </p>
+            <div class="about-facts" aria-label="Education at a glance">
+              <div><span class="about-facts__value">VIT Chennai</span><span class="about-facts__label">University</span></div>
+              <div><span class="about-facts__value">9.04</span><span class="about-facts__label">CGPA</span></div>
+              <div><span class="about-facts__value">Year 02</span><span class="about-facts__label">Current year</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--work" id="work" data-scene-section="work" aria-labelledby="work-title">
+        <div class="section-shell">
+          <div class="section-heading section-heading--row reveal">
+            <div>
+              <p class="eyebrow"><span class="section-index">02</span> Selected work</p>
+              <h2 id="work-title">Things I’ve <em>built.</em></h2>
+            </div>
+            <p class="section-intro">A couple of hands-on projects, from library workflows to chatting with documents.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card project-card--library reveal">
+              <div class="project-card__visual project-card__visual--library" aria-hidden="true">
+                <div class="project-art project-art--library">
+                  <span class="project-art__big-number">05</span>
+                  <div class="project-art__labels">
+                    <span>Dashboard</span><span>Books</span><span>Students</span><span>Borrow</span><span>History</span>
+                  </div>
+                  <span class="project-art__note">One library · five views</span>
+                </div>
+                <span class="project-card__visual-caption">01 / Library workflows</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__topline"><span>Full-stack · Solo build</span><span>01</span></div>
+                <h3>Library Management System</h3>
+                <p>
+                  A React app with five views—Dashboard, Books, Students, Borrow, and History—connected to my own Express and MongoDB REST API.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>React</li><li>React Router</li><li>Axios</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Mongoose</li>
+                </ul>
+                <a class="text-link" href="https://github.com/Kruthica/Library_management" target="_blank" rel="noopener noreferrer">
+                  View repository <span aria-hidden="true">↗</span>
+                </a>
+                <details class="project-details">
+                  <summary>More about the build <span aria-hidden="true">＋</span></summary>
+                  <ul>
+                    <li>Created reusable Sidebar, Header, Modal, Table, and Search components.</li>
+                    <li>Integrated book, student, and borrow-record endpoints.</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+
+            <article class="project-card project-card--rag reveal">
+              <div class="project-card__visual project-card__visual--rag" aria-hidden="true">
+                <div class="project-art project-art--rag">
+                  <div class="rag-document">
+                    <span class="rag-document__badge">PDF</span>
+                    <i></i><i></i><i></i>
+                    <span class="rag-document__fold"></span>
+                  </div>
+                  <div class="rag-flow">
+                    <span>Upload</span><i aria-hidden="true">→</i>
+                    <span>Chat</span><i aria-hidden="true">→</i>
+                    <span>Stream</span>
+                  </div>
+                </div>
+                <span class="project-card__visual-caption">02 / Document conversations</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__topline"><span>Full-stack · Solo build</span><span>02</span></div>
+                <h3>Lang-RAG: AI Document Chat</h3>
+                <p>
+                  A PDF-based conversational AI tool with drag-and-drop upload, streaming responses, and a responsive chat interface connected to a FastAPI backend.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>React</li><li>Vite</li><li>Tailwind CSS</li><li>Axios</li><li>FastAPI</li>
+                </ul>
+                <a class="text-link" href="https://github.com/Kruthica/lang-rag" target="_blank" rel="noopener noreferrer">
+                  View repository <span aria-hidden="true">↗</span>
+                </a>
+                <details class="project-details">
+                  <summary>More about the build <span aria-hidden="true">＋</span></summary>
+                  <ul>
+                    <li>Implemented PDF drag-and-drop upload.</li>
+                    <li>Built real-time streaming chat responses and a responsive chat UI.</li>
+                  </ul>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--experience" id="experience" data-scene-section="experience" aria-labelledby="experience-title">
+        <div class="section-shell experience-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span class="section-index">03</span> Experience</p>
+            <h2 id="experience-title">Learning by<br><em>doing the work.</em></h2>
+            <p class="section-intro">A growing practice in building and bringing interfaces to life.</p>
+          </div>
+          <div class="experience-list">
+            <article class="experience-item reveal">
+              <p class="experience-item__date">5 Aug 2026 — 5 Oct 2026</p>
+              <div>
+                <p class="experience-item__company">MIRAI Innovations Pvt Ltd</p>
+                <h3>Frontend &amp; UI Lead — Layer</h3>
+                <p>Owned frontend integration in React from team-provided design files. Implemented screen flows, state handling, and error/recovery states against product requirements; checked acceptance criteria and documented setup and build steps.</p>
+              </div>
+            </article>
+            <article class="experience-item reveal">
+              <p class="experience-item__date">2 May 2026 — 30 Jun 2026</p>
+              <div>
+                <p class="experience-item__company">Inspireleap</p>
+                <h3>Web Development Intern</h3>
+                <p>Built and deployed a full-stack Library Management System using React, Express, and MongoDB, with the frontend on Vercel and the backend on Render.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--credentials" id="credentials" data-scene-section="credentials" aria-labelledby="credentials-title">
+        <div class="section-shell">
+          <div class="section-heading section-heading--row reveal">
+            <div>
+              <p class="eyebrow"><span class="section-index">04</span> Credentials &amp; participation</p>
+              <h2 id="credentials-title">Proof of <em>curiosity.</em></h2>
+            </div>
+            <p class="section-intro">Badges, training, and event participation documented in the certificates provided.</p>
+          </div>
+
+          <div class="credential-grid">
+            <article class="credential-card reveal">
+              <img src="assets/images/kaggle-community-competitor.jpg" alt="Kaggle Community Competitor badge dated 16 August 2026" width="1800" height="1110" loading="lazy" decoding="async">
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Kaggle badge</p>
+                <h3>Community Competitor</h3>
+                <p>Earned 16 August 2026.</p>
+              </div>
+            </article>
+            <article class="credential-card reveal">
+              <img src="assets/images/kaggle-getting-started-competitor.jpg" alt="Kaggle Getting Started Competitor badge dated 9 December 2026" width="1800" height="1110" loading="lazy" decoding="async">
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Kaggle badge</p>
+                <h3>Getting Started Competitor</h3>
+                <p>Earned 9 December 2026.</p>
+              </div>
+            </article>
+            <article class="credential-card reveal">
+              <img src="assets/images/kaggle-community-member.jpg" alt="Kaggle Community Member badge dated 24 March 2026" width="1800" height="1110" loading="lazy" decoding="async">
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Kaggle badge</p>
+                <h3>Community Member</h3>
+                <p>Earned 24 March 2026.</p>
+              </div>
+            </article>
+            <article class="credential-card reveal">
+              <img src="assets/images/kaggle-python-coder.jpg" alt="Kaggle Python Coder badge dated 3 October 2026" width="1800" height="1110" loading="lazy" decoding="async">
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Kaggle badge</p>
+                <h3>Python Coder</h3>
+                <p>Earned 3 October 2026.</p>
+              </div>
+            </article>
+            <article class="credential-card reveal">
+              <img src="assets/images/ecsoc-summer-of-code-2026.jpg" alt="Elite Coders Summer of Code 2026 certificate of participation for Kruthica D" width="1800" height="1273" loading="lazy" decoding="async">
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Program participation</p>
+                <h3>Elite Coders Summer of Code 2026</h3>
+                <p>Participation certificate; contributor, Level 1.</p>
+              </div>
+            </article>
+            <article class="credential-card reveal">
+              <img src="assets/images/scaler-rag-masterclass.jpg" alt="Scaler Masterclass certificate of participation for Designing Scalable RAG Pipelines, 21 May 2026" width="1250" height="830" loading="lazy" decoding="async">
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Masterclass participation</p>
+                <h3>Designing Scalable RAG Pipelines</h3>
+                <p>Scaler Masterclass · 21 May 2026.</p>
+              </div>
+            </article>
+            <article class="credential-card credential-card--text reveal">
+              <div class="credential-card__mark" aria-hidden="true">01</div>
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Training participation</p>
+                <h3>Artificial Intelligence &amp; Machine Learning in the Space Sector</h3>
+                <p>India Space Academy · 13–19 October 2025.</p>
+              </div>
+            </article>
+            <article class="credential-card credential-card--text reveal">
+              <div class="credential-card__mark" aria-hidden="true">02</div>
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Event participation</p>
+                <h3>DeFy ’26</h3>
+                <p>Participated as part of Team Crypto Coders.</p>
+              </div>
+            </article>
+            <article class="credential-card credential-card--text reveal">
+              <div class="credential-card__mark" aria-hidden="true">03</div>
+              <div class="credential-card__body">
+                <p class="credential-card__kind">Webinar participation</p>
+                <h3>Simulaunch</h3>
+                <p>IEEE Solid-State Circuits Society webinar at VIT Chennai · date printed on certificate: 01/08/2026.</p>
+              </div>
+            </article>
+          </div>
+          <p class="credentials-note reveal">Internship completion certificates are reflected in the experience dates above.</p>
+        </div>
+      </section>
+
+      <section class="section section--skills" id="skills" data-scene-section="skills" aria-labelledby="skills-title">
+        <div class="section-shell">
+          <div class="section-heading section-heading--row reveal">
+            <div>
+              <p class="eyebrow"><span class="section-index">05</span> Skills</p>
+              <h2 id="skills-title">The tools I <em>think with.</em></h2>
+            </div>
+            <p class="section-intro">A practical toolkit, growing one project and question at a time.</p>
+          </div>
+          <div class="skill-groups">
+            <article class="skill-group reveal">
+              <span class="skill-group__number">01</span>
+              <div><h3>Frontend</h3><p>React, Vite, Tailwind CSS, JavaScript, HTML, CSS, Axios</p></div>
+            </article>
+            <article class="skill-group reveal">
+              <span class="skill-group__number">02</span>
+              <div><h3>Backend &amp; APIs</h3><p>Node.js, Express, MongoDB, REST APIs</p></div>
+            </article>
+            <article class="skill-group reveal">
+              <span class="skill-group__number">03</span>
+              <div><h3>Tools</h3><p>Git, GitHub, Figma, VS Code, Vercel, Render</p></div>
+            </article>
+            <article class="skill-group skill-group--learning reveal">
+              <span class="skill-group__number">04</span>
+              <div><h3>Learning &amp; exploring</h3><p>Python, Java, C++, data structures and algorithms, machine learning, generative AI, RAG</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--elsewhere" data-scene-section="elsewhere" aria-labelledby="elsewhere-title">
+        <div class="section-shell elsewhere-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow"><span class="section-index">06</span> Beyond the build</p>
+            <h2 id="elsewhere-title">Pencils, paper<br><em>and pages.</em></h2>
+          </div>
+          <div class="elsewhere-content reveal">
+            <article><span aria-hidden="true">✳</span><div><h3>Drawing</h3><p>I like slowing down to notice how a few lines can give a sketch its character.</p></div></article>
+            <article><span aria-hidden="true">⌁</span><div><h3>Reading</h3><p>Reading lets me follow someone else’s curiosity for a while and see where it takes me.</p></div></article>
+            <div class="github-note">
+              <p class="github-note__label">Find more on GitHub</p>
+              <a href="https://github.com/Kruthica" target="_blank" rel="noopener noreferrer">Profile <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Kruthica/Vinai-dashboard" target="_blank" rel="noopener noreferrer">Vinai dashboard <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/Kruthica/Mfa-project" target="_blank" rel="noopener noreferrer">MFA notebook <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" data-scene-section="contact" aria-labelledby="contact-title">
+        <div class="section-shell contact-layout">
+          <div class="contact-copy reveal">
+            <p class="eyebrow"><span class="section-index">07</span> Contact</p>
+            <h2 id="contact-title">Let’s build something <em>interesting.</em></h2>
+            <p>Have an idea, project, or opportunity? Let’s talk.</p>
+            <a class="button button--light" href="mailto:ponmathikeerthi7316@gmail.com">
+              Email me <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="contact-links reveal">
+            <a href="https://www.linkedin.com/in/kruthica-d-1a334b400" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/Kruthica" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="mailto:ponmathikeerthi7316@gmail.com">ponmathikeerthi7316@gmail.com <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="contact-decoration" aria-hidden="true">KD<span>·</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-scene-section="footer">
+      <div class="section-shell site-footer__inner">
+        <span>© 2026 Kruthica D</span>
+        <span>Made with curiosity.</span>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
